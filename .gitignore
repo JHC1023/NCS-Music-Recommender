@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+virtualenv/
+env/
+venv/
+
+# Data and Model files
+data/
+models/
+*.csv
+*.pkl
+*.pickle
+*.model
+*.mtx
+
+# IDE / Editor specific
+.vscode/
+.idea/
